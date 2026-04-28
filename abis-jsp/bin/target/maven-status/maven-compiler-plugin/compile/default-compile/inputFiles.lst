@@ -1,0 +1,14 @@
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/filters/AuthFilter.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/models/Applicant.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/models/BiometricData.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/models/SearchRequest.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/services/AuthService.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/services/EnrollmentService.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/DashboardServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/DeleteServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/EnrollmentServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/IdentificationServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/LoginServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/LogoutServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/VerificationServlet.java
+/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/utils/UUIDGenerator.java

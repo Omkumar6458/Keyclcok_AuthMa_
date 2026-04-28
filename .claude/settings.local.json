@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality \\(JSP-Servlet\\)/abis-jsp/src/main/java/com/magicalid/abis/servlets\")",
+      "Bash(mkdir -p \"/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality \\(JSP-Servlet\\)/abis-jsp/src/main/java/com/magicalid/abis/models\")",
+      "Bash(mkdir -p \"/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality \\(JSP-Servlet\\)/abis-jsp/src/main/java/com/magicalid/abis/services\")",
+      "Bash(mkdir -p \"/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality \\(JSP-Servlet\\)/abis-jsp/src/main/java/com/magicalid/abis/filters\")",
+      "Bash(mkdir -p \"/home/mantra/Documents/Jeet/ABIS/ABIS-Funtionality \\(JSP-Servlet\\)/abis-jsp/src/main/java/com/magicalid/abis/utils\")",
+      "Bash(grep -l 'jakarta.tags.core' src/main/webapp/WEB-INF/jsp/**/*.jsp src/main/webapp/WEB-INF/jsp/*.jsp src/main/webapp/login.jsp)",
+      "Bash(grep -c '\\\\${' src/main/webapp/WEB-INF/jsp/tabs/enrollment.jsp)",
+      "Bash(grep 'tab-pane' src/main/webapp/WEB-INF/jsp/tabs/*.jsp)",
+      "Bash(xargs ls *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
+      "Bash(npx vite *)"
+    ]
+  }
+}

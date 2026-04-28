@@ -1,0 +1,17 @@
+com/magicalid/abis/servlets/LoginServlet.class
+com/magicalid/abis/servlets/DeleteServlet.class
+com/magicalid/abis/services/AuthService1.class
+com/magicalid/abis/config/KeycloakConfig.class
+com/magicalid/abis/models/BiometricData$CaptureSlot.class
+com/magicalid/abis/servlets/CallbackServlet.class
+com/magicalid/abis/servlets/EnrollmentServlet.class
+com/magicalid/abis/utils/UUIDGenerator.class
+com/magicalid/abis/services/EnrollmentService.class
+com/magicalid/abis/servlets/VerificationServlet.class
+com/magicalid/abis/models/BiometricData.class
+com/magicalid/abis/models/Applicant.class
+com/magicalid/abis/filters/AuthFilter.class
+com/magicalid/abis/servlets/IdentificationServlet.class
+com/magicalid/abis/models/SearchRequest.class
+com/magicalid/abis/servlets/DashboardServlet.class
+com/magicalid/abis/servlets/LogoutServlet.class

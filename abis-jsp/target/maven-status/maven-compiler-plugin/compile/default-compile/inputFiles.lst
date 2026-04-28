@@ -1,0 +1,16 @@
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/config/KeycloakConfig.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/filters/AuthFilter.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/models/Applicant.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/models/BiometricData.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/models/SearchRequest.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/services/AuthService1.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/services/EnrollmentService.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/CallbackServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/DashboardServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/DeleteServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/EnrollmentServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/IdentificationServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/LoginServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/LogoutServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/servlets/VerificationServlet.java
+/home/om/Documents/ABIS-Funtionality JSP-Servlet/ABIS-Funtionality (JSP-Servlet)/abis-jsp/src/main/java/com/magicalid/abis/utils/UUIDGenerator.java

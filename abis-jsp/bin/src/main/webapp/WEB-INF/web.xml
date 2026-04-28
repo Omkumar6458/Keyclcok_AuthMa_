@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>MagicalID-ABIS</display-name>
+    <description>Biometric Identity Management System</description>
+
+    <!-- ======================== -->
+    <!--     WELCOME FILE         -->
+    <!-- ======================== -->
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- ======================== -->
+    <!--     SESSION CONFIG       -->
+    <!-- ======================== -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <!-- ======================== -->
+    <!--     FILTER: Auth         -->
+    <!-- ======================== -->
+    <filter>
+        <filter-name>AuthFilter</filter-name>
+        <filter-class>com.magicalid.abis.filters.AuthFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/app/*</url-pattern>
+    </filter-mapping>
+
+    <!-- ======================== -->
+    <!--     SERVLET: Login       -->
+    <!-- ======================== -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- ======================== -->
+    <!--     SERVLET: Logout      -->
+    <!-- ======================== -->
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <!-- ======================== -->
+    <!--     SERVLET: Dashboard   -->
+    <!-- ======================== -->
+    <servlet>
+        <servlet-name>DashboardServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.DashboardServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DashboardServlet</servlet-name>
+        <url-pattern>/app/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <!-- ======================== -->
+    <!--     SERVLET: Enrollment  -->
+    <!-- ======================== -->
+    <servlet>
+        <servlet-name>EnrollmentServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.EnrollmentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EnrollmentServlet</servlet-name>
+        <url-pattern>/app/enrollment</url-pattern>
+    </servlet-mapping>
+
+    <!-- ============================== -->
+    <!--     SERVLET: Identification    -->
+    <!-- ============================== -->
+    <servlet>
+        <servlet-name>IdentificationServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.IdentificationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>IdentificationServlet</servlet-name>
+        <url-pattern>/app/identification</url-pattern>
+    </servlet-mapping>
+
+    <!-- ============================== -->
+    <!--     SERVLET: Verification      -->
+    <!-- ============================== -->
+    <servlet>
+        <servlet-name>VerificationServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.VerificationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>VerificationServlet</servlet-name>
+        <url-pattern>/app/verification</url-pattern>
+    </servlet-mapping>
+
+    <!-- ======================== -->
+    <!--     SERVLET: Delete      -->
+    <!-- ======================== -->
+    <servlet>
+        <servlet-name>DeleteServlet</servlet-name>
+        <servlet-class>com.magicalid.abis.servlets.DeleteServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteServlet</servlet-name>
+        <url-pattern>/app/delete</url-pattern>
+    </servlet-mapping>
+
+    <!-- ======================== -->
+    <!--     ERROR PAGES          -->
+    <!-- ======================== -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/WEB-INF/jsp/errors/404.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/WEB-INF/jsp/errors/500.jsp</location>
+    </error-page>
+
+</web-app>
